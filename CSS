@@ -1,0 +1,45 @@
+body {
+  background: #f4f4f4;
+  font-family: 'Courier New', Courier, monospace;
+  display: flex;
+  justify-content: center;
+  padding: 30px;
+}
+
+.struk {
+  width: 300px;
+  background: white;
+  padding: 20px;
+  border: 1px dashed #333;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.header, .footer {
+  text-align: center;
+  font-size: 12px;
+}
+
+.header h2 {
+  margin: 0;
+  font-size: 18px;
+  letter-spacing: 2px;
+}
+
+hr {
+  border: none;
+  border-top: 1px dashed #aaa;
+  margin: 10px 0;
+}
+
+.item, .total {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  margin: 5px 0;
+}
+
+.total.grand {
+  font-weight: bold;
+  font-size: 16px;
+  margin-top: 10px;
+}
